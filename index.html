@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dwam | Diseño Web a Medida</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-animated">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <header id="main-header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-text">dwam.</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="scroll-container" id="scroll-wrapper">
+        
+        <section class="snap-section" id="hero">
+            <div class="content hero-content">
+                <h1 class="reveal-text">Diseño web a medida.</h1>
+                <p class="reveal-text delay-1">Creamos experiencias digitales únicas con una estética insuperable. Arquitectura sobria, carga instantánea y resultados estratégicos para marcas líderes.</p>
+                <div class="reveal-text delay-2">
+                    <a href="#nosotros" class="btn btn-primary">Descubrir dwam</a>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator reveal-text delay-3">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <section class="snap-section" id="nosotros">
+            <div class="content about-content">
+                <div class="about-text">
+                    <h2 class="reveal-text">Impulsamos tu presencia digital.</h2>
+                    <div class="title-line reveal-text delay-1"></div>
+                    <p class="reveal-text delay-1">En <strong>dwam</strong>, no solo construimos sitios; desarrollamos herramientas de venta personalizadas y optimizadas para convertir cada visita en una oportunidad de negocio.</p>
+                    
+                    <div class="about-stats reveal-text delay-2">
+                        <div class="stat">
+                            <span>Inversión desde</span>
+                            ARS $400.000
+                        </div>
+                        <div class="stat">
+                            <span>Entrega</span>
+                            ~20 días
+                        </div>
+                    </div>
+                    
+                    <div class="reveal-text delay-3">
+                        <a href="#contacto" class="btn btn-outline">Solicitar presupuesto</a>
+                    </div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card reveal-card">
+                        <h4>WordPress</h4>
+                        <p>Gestión intuitiva y flexibilidad total para escalar tu proyecto.</p>
+                    </div>
+                    <div class="about-card reveal-card delay-1">
+                        <h4>Páginas de Servicio</h4>
+                        <p>Landing pages de alto impacto enfocadas en la conversión.</p>
+                    </div>
+                    <div class="about-card reveal-card delay-2">
+                        <h4>E-commerce</h4>
+                        <p>Tiendas online optimizadas para maximizar tus ventas.</p>
+                    </div>
+                    <div class="about-card reveal-card delay-3">
+                        <h4>Node.js / Custom</h4>
+                        <p>Desarrollos a medida para necesidades técnicas complejas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="snap-section" id="servicios">
+            <div class="content">
+                <h2 class="reveal-text">Nuestra tecnología.</h2>
+                <div class="services-grid">
+                    <div class="service-card reveal-card">
+                        <div class="icon">✦</div>
+                        <h3>Webs Estáticas</h3>
+                        <p>Velocidad de carga superior y seguridad blindada. El estándar moderno para portfolios y presentaciones corporativas.</p>
+                    </div>
+                    <div class="service-card reveal-card delay-1">
+                        <div class="icon">⟡</div>
+                        <h3>Webs Dinámicas</h3>
+                        <p>Sistemas robustos con manejo de datos en tiempo real. Escalabilidad garantizada para ecosistemas digitales activos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="snap-section" id="contacto">
+            <div class="content contact-content">
+                <div class="contact-text">
+                    <h2 class="reveal-text">¿Trabajamos juntos?</h2>
+                    <div class="title-line reveal-text delay-1"></div>
+                    <p class="reveal-text delay-1">Contanos tu idea y llevemos la identidad de tu empresa al siguiente nivel. Estamos listos para empezar.</p>
+                </div>
+                
+                <form class="contact-form reveal-card delay-2">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="tucorreo@empresa.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="+54 9 11 ...">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" placeholder="Breve descripción del proyecto..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">Enviar Consulta</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
